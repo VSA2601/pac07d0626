@@ -1,0 +1,23 @@
+CREATE TABLE Employees (
+    EmpID INT PRIMARY KEY,
+    Name VARCHAR(50),
+    Department VARCHAR(50),
+    Salary DECIMAL(10,2)
+);
+INSERT INTO Employees (EmpID, Name, Department, Salary)
+VALUES
+(1, 'Ravi', 'HR', 35000),
+(2, 'Cristiano', 'Finance', 50000),
+(3, 'Anita', 'IT', 60000),
+(4, 'Rahul', 'Marketing', 40000),
+(5, 'Rita', 'Finance', 55000);
+-- Sum of all salaries
+SELECT SUM(Salary) AS Total_Salary FROM Employees;
+-- Average salary
+SELECT AVG(Salary) AS Average_Salary FROM Employees;
+-- Count of all departments (unique departments)
+SELECT COUNT(DISTINCT Department) AS Department_Count FROM Employees;
+-- Minimum and Maximum salary
+SELECT MIN(Salary) AS Minimum_Salary,
+       MAX(Salary) AS Maximum_Salary
+FROM Employees;
